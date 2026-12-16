@@ -40,11 +40,33 @@ A separate 18-observation comparison including changes in school enrollment foun
 
 ## Repository contents
 
-The repository will contain the research report, analysis notebook, source dataset (where redistribution is permitted), and selected figures.
+- [Research report (PDF)](Afghanistan_Socioeconomic_Research_Report_Times_New_Roman_Fixed.pdf)
+- [Research report (Word)](Afghanistan_Socioeconomic_Research_Report_Times_New_Roman_Fixed.docx)
+- [Python analysis notebook](Afghanistan_Socioeconomic_Analysis%20(1).ipynb)
+- [Source dataset (CSV)](Afghanistan_Socioeconomic_Data.csv)
+- [Methodology](METHODOLOGY.md)
+- [All research figures](figures/)
+
+## Selected figures
+
+The figures are stored separately in the `figures/` directory:
+
+| Figure | Preview |
+|---|---|
+| Socioeconomic indicators | ![Socioeconomic indicators](figures/Afghanistan_Socioeconomic_Indicators.png) |
+| GDP per capita, 2001–2024 | ![GDP per capita](figures/Afghanistan_GDP_Per_Capita_2001_2024.png) |
+| GDP per capita – Figure 2 | [View PNG](figures/Afghanistan_GDP_Figure2_Fixed.png) |
+| Primary school enrollment | ![School enrollment](figures/Afghanistan_School_Enrollment_2001_2024.png) |
+| Unemployment rate | ![Unemployment rate](figures/Afghanistan_Unemployment_Rate_2001_2024.png) |
+| Correlation heatmap | ![Correlation heatmap](figures/Afghanistan_Correlation_Heatmap.png) |
+| Unemployment and GDP regression | ![Regression plot](figures/Unemployment_GDP_Regression.png) |
+| Annotated unemployment–GDP regression | [View PNG](figures/Unemployment_GDP_Regression_Annotated.png) |
+| Regression coefficients and confidence intervals | [View PNG](figures/Regression_Coefficients_Confidence_Intervals.png) |
+| Residuals versus fitted values | [View PNG](figures/Residuals_vs_Fitted_Main_Model.png) |
 
 ## Reproducibility
 
-The analysis was conducted in Python using Google Colab. The notebook and exact dataset version should be included before treating the repository as fully reproducible.
+The analysis was conducted in Python using Google Colab. The repository includes the analysis notebook and the CSV dataset used for the reported analysis. Open the notebook in Google Colab or Jupyter and run the cells in order.
 
 ## Citation
 
